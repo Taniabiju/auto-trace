@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | AutoTrace</title>
+    <link rel="stylesheet" href="css/user.css">
+    <script src="js/user.js" defer></script>
+</head>
+<body>
+    <main class="auth-wrap login-wrap">
+        <section class="auth-card login-card">
+            <div class="login-photo" role="img" aria-label="Blue car parked beside a scenic road">
+                <div class="login-photo-overlay">
+                    <div class="brand"><span>A</span> AutoTrace</div>
+                    <p class="eyebrow">YOUR JOURNEY, WELL RECORDED</p>
+                    <h2>Know the road behind you.</h2>
+                    <p>Every owner, service and milestone—together in one trusted history.</p>
+                    <div class="photo-caption"><span>01</span> COMPLETE VEHICLE HISTORY</div>
+                </div>
+            </div>
+            <div class="login-content">
+                <p class="eyebrow">WELCOME BACK</p>
+                <h1>Sign in</h1>
+                <p>Enter your username and password to continue.</p>
+
+                <form id="loginForm" class="auth-form">
+                    <label class="field">
+                        Username
+                        <input name="username" type="text" required maxlength="150"
+                               autocomplete="username" placeholder="Your username">
+                    </label>
+
+                    <label class="field">
+                        Password
+                        <input name="password" type="password" required minlength="8"
+                               autocomplete="current-password" placeholder="Your password">
+                    </label>
+
+                    <button class="btn btn-primary" type="submit">Sign in</button>
+                    <p id="formMessage" class="message" role="status"></p>
+                </form>
+
+                <div class="auth-foot">
+                    New here? <a href="register.html">Create account</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

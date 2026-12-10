@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard | AutoTrace</title>
+    <link rel="stylesheet" href="css/user.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <script src="js/user.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+<body>
+    <div class="layout admin-layout">
+        <aside class="sidebar">
+            <div class="brand"><span>A</span> AutoTrace</div>
+            <p class="nav-label">ADMINISTRATION</p>
+            <nav class="nav" aria-label="Admin navigation">
+                <a class="active" href="admin.html">▦ <span>Overview</span></a>
+                <a href="adminvehicle.html"> <span>Vehicle History</span></a>
+                <a href="adminownership.html">↔ <span>Ownership History</span></a>
+                <a href="adminservice.html">🛠 <span>Service History</span></a>
+                <a href="adminaccident.html">⚠ <span>Accident History</span></a>
+                <a href="admindocuments.html">▤ <span>Vehicle Documents</span></a>
+            </nav>
+            <div class="side-bottom">Admin dashboard<small>Live vehicle database</small></div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">ADMIN PANEL</p>
+                    <h1>Overview</h1>
+                </div>
+                <div class="topbar-actions admin-topbar-actions">
+                    <span class="badge">Signed in: admin</span>
+                    <button id="logoutButton" class="btn btn-secondary" type="button">Logout</button>
+                </div>
+            </header>
+
+            <p id="dashboardMessage" class="message" role="status"></p>
+
+            <section class="dashboard-hero">
+                <div class="dashboard-hero-copy">
+                    <p class="eyebrow">LIVE DATABASE OVERVIEW</p>
+                    <h2>AutoTrace administration</h2>
+                    <p>Review vehicle records, ownership, service and accident data, plus document alerts.</p>
+                </div>
+                <img
+                    src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                    alt="Modern vehicle ready for the road"
+                    loading="lazy">
+                <span class="dashboard-hero-shade" aria-hidden="true"></span>
+            </section>
+
+            <section class="form-grid admin-summary-grid" aria-label="Live database summary">
+                <article class="panel">
+                    <h2><span aria-hidden="true">🚗</span> Total Vehicles</h2>
+                    <p id="adminTotalVehicles">Loading…</p>
+                </article>
+                <article class="panel">
+                    <h2><span aria-hidden="true">👥</span> Registered Owners</h2>
+                    <p id="adminTotalOwners">Loading…</p>
+                </article>
+                <article class="panel">
+                    <h2><span aria-hidden="true">🧑‍💻</span> Website Users</h2>
+                    <p id="adminTotalUsers">Loading…</p>
+                </article>
+                <article class="panel">
+                    <h2><span aria-hidden="true">📄</span> Ownership Records</h2>
+                    <p id="adminTotalOwnershipRecords">Loading…</p>
+                </article>
+                <article class="panel">
+                    <h2><span aria-hidden="true">🛠️</span> Service Records</h2>
+                    <p id="adminTotalServices">Loading…</p>
+                </article>
+                <article class="panel">
+                    <h2><span aria-hidden="true">⚠️</span> Accident Records</h2>
+                    <p id="adminTotalAccidents">Loading…</p>
+                </article>
+            </section>
+
+            <p id="summaryNote" class="muted">Counts are loaded directly from MySQL.</p>
+
+            <section class="panel">
+                <div class="panel-head">
+                    <h2>Recent database activity</h2>
+                </div>
+                <div id="recentActivity" class="stack-list" aria-live="polite">
+                    <div class="empty">Loading recent activity…</div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-head">
+                    <h2>Alerts</h2>
+                    <span id="alertCount" class="badge">Loading…</span>
+                </div>
+                <div id="alertList" class="stack-list" aria-live="polite">
+                    <div class="empty">Checking vehicle and document records…</div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

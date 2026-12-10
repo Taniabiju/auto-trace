@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Service History | AutoTrace Admin</title>
+    <link rel="stylesheet" href="css/user.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/admin-records.css">
+    <script src="js/user.js" defer></script>
+    <script src="js/admin-records.js" defer></script>
+</head>
+<body>
+    <div class="layout admin-layout">
+        <aside class="sidebar">
+            <div class="brand"><span>A</span> AutoTrace</div>
+            <p class="nav-label">ADMINISTRATION</p>
+            <nav class="nav" aria-label="Admin navigation">
+                <a href="admin.html">▦ <span>Overview</span></a>
+                <a href="adminvehicle.html"> ▩<span>Vehicle History</span></a>
+                <a href="adminownership.html">↔ <span>Ownership History</span></a>
+                <a class="active" href="adminservice.html">🛠 <span>Service History</span></a>
+                <a href="adminaccident.html">⚠ <span>Accident History</span></a>
+                <a href="admindocuments.html">▤ <span>Vehicle Documents</span></a>
+            </nav>
+            <div class="side-bottom">Admin dashboard<small>Live vehicle database</small></div>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <div><p class="eyebrow">SERVICE RECORDS</p><h1>Service History</h1></div>
+                <div class="admin-topbar-actions">
+                    <span class="badge">Signed in: admin</span>
+                    <button id="logoutButton" class="btn btn-secondary" type="button">Logout</button>
+                </div>
+            </header>
+            <p id="dashboardMessage" class="message" role="status"></p>
+            <section class="panel admin-records-panel" data-record-type="services">
+                <div class="panel-head">
+                    <div>
+                        <h2>Services by vehicle</h2>
+                        <p class="muted">Maintenance and repair records grouped by vehicle registration.</p>
+                    </div>
+                    <span id="recordCount" class="badge">Loading…</span>
+                </div>
+                <div id="recordState" class="empty" role="status">Loading service history…</div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

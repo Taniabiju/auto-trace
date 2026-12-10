@@ -1,0 +1,108 @@
+.admin-records-panel {
+    min-width: 0;
+}
+
+.admin-records-panel > .panel-head {
+    margin-bottom: 20px;
+}
+
+.admin-records-panel > .panel-head h2 {
+    margin-bottom: 5px;
+}
+
+.admin-records-panel > .panel-head p {
+    margin: 0;
+}
+
+.admin-record-table-wrap {
+    width: 100%;
+    max-height: min(68vh, 760px);
+    overflow: auto;
+    border-color: var(--border);
+    background: var(--surface);
+}
+
+.admin-record-table {
+    min-width: 760px;
+    margin: 0;
+    border-spacing: 0;
+}
+
+.admin-record-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--surface-raised);
+    color: var(--text);
+    white-space: nowrap;
+}
+
+.admin-record-table td {
+    max-width: 360px;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+
+.admin-record-table td input,
+.admin-record-table td select {
+    width: 100%;
+    min-width: 110px;
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-raised);
+    color: var(--text);
+    font: inherit;
+}
+
+.admin-record-table td input:focus,
+.admin-record-table td select:focus {
+    border-color: var(--accent);
+    outline: 2px solid color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.admin-record-actions {
+    display: flex;
+    min-width: 180px;
+    gap: 8px;
+}
+
+.admin-record-actions .btn {
+    min-height: 36px;
+    padding: 7px 11px;
+    white-space: nowrap;
+}
+
+.btn-danger {
+    border-color: color-mix(in srgb, var(--danger) 50%, transparent);
+    background: color-mix(in srgb, var(--danger) 12%, var(--surface));
+    color: var(--danger);
+}
+
+.btn-danger:hover {
+    background: color-mix(in srgb, var(--danger) 22%, var(--surface));
+    color: var(--danger);
+}
+
+.admin-record-table tbody tr:nth-child(even) {
+    background: color-mix(in srgb, var(--surface-raised) 58%, var(--surface));
+}
+
+.admin-record-table tbody tr:hover {
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+#recordState.error {
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
+@media (max-width: 600px) {
+    .admin-records-panel > .panel-head {
+        align-items: flex-start;
+    }
+
+    .admin-record-table {
+        min-width: 680px;
+    }
+}

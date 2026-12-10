@@ -1,0 +1,43 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search Vehicles | AutoTrace</title>
+    <link rel="stylesheet" href="css/user.css">
+    <script src="js/user.js" defer></script>
+</head>
+<body>
+    <main class="main">
+        <header class="topbar">
+            <h1>Search Vehicles</h1>
+            <a id="dashboardReturnLink" class="btn btn-secondary" href="user.html">Dashboard</a>
+        </header>
+
+        <section class="panel">
+            <h2>Browse vehicle history</h2>
+            <p>Choose a brand to explore its vehicles, or search by registration number, chassis number, vehicle ID, model or fuel type.</p>
+
+            <form id="searchForm" class="toolbar">
+                <input id="query" type="search"
+                       placeholder="Registration, chassis number, vehicle ID, brand or model">
+                <button class="btn btn-primary" type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="brand-section" aria-labelledby="brandHeading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE THE GARAGE</p>
+                    <h2 id="brandHeading">Browse by brand</h2>
+                </div>
+                <span id="brandCount" class="muted"></span>
+            </div>
+            <div id="brandCatalog" class="brand-grid" aria-live="polite"></div>
+        </section>
+
+        <section id="searchResults"></section>
+    </main>
+</body>
+</html>

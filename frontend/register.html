@@ -1,0 +1,111 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register | AutoTrace</title>
+    <link rel="stylesheet" href="css/user.css">
+    <script src="js/user.js" defer></script>
+</head>
+<body>
+    <main class="auth-wrap register-wrap">
+        <section class="auth-card register-card">
+            <div class="register-photo" role="img" aria-label="Classic car on a winding mountain road">
+                <div class="register-photo-copy">
+                    <div class="brand"><span>A</span> AutoTrace</div>
+                    <p class="eyebrow">A BETTER WAY TO KEEP YOUR HISTORY</p>
+                    <h2>Every car has a story.</h2>
+                    <p>Start yours with a complete record of the people, care and miles behind your vehicle.</p>
+                    <div class="photo-caption"><span>01</span> YOUR VEHICLE STORY STARTS HERE</div>
+                </div>
+            </div>
+            <div class="register-content">
+                <p class="eyebrow">JOIN AUTOTRACE</p>
+                <h1>Create account</h1>
+                <p>Create an account to access your vehicle-history project.</p>
+
+                <form id="registerForm" class="auth-form">
+                <label class="field">
+                    Full name
+                    <input
+                        name="name"
+                        type="text"
+                        required
+                        maxlength="100"
+                        autocomplete="name"
+                        placeholder="Enter your name">
+                </label>
+
+                <label class="field">
+                    Username
+                    <input
+                        name="username"
+                        type="text"
+                        required
+                        minlength="3"
+                        maxlength="30"
+                        autocomplete="username"
+                        pattern="[A-Za-z0-9._-]{3,30}"
+                        title="Use 3–30 letters, numbers, dots, underscores or hyphens."
+                        placeholder="Choose a username">
+                </label>
+
+                <label class="field">
+                    Email
+                    <input
+                        name="email"
+                        type="email"
+                        required
+                        maxlength="150"
+                        autocomplete="email"
+                        placeholder="Enter your email">
+                </label>
+
+                <label class="field">
+                    Password
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        required
+                        minlength="8"
+                        autocomplete="new-password"
+                        placeholder="At least 8 characters">
+                </label>
+
+                <label class="field">
+                    Confirm password
+                    <input
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        type="password"
+                        required
+                        minlength="8"
+                        autocomplete="new-password"
+                        placeholder="Enter the password again">
+                </label>
+
+                <p
+                    id="formMessage"
+                    class="message"
+                    role="status"
+                    aria-live="polite"></p>
+
+                <button
+                    id="registerButton"
+                    class="btn btn-primary"
+                    type="submit">
+                    Create account
+                </button>
+                </form>
+
+                <div class="auth-foot">
+                    Already registered?
+                    <a href="login.html">Sign in</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

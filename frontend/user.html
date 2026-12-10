@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Dashboard | AutoTrace</title>
+    <link rel="stylesheet" href="css/user.css">
+    <script src="js/user.js" defer></script>
+</head>
+<body>
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">AUTOTRACE</p>
+                <h1>Dashboard</h1>
+            </div>
+            <a class="btn btn-secondary" href="index.html">Home</a>
+        </header>
+
+        <p id="dashboardMessage" class="message" role="status"></p>
+
+        <section class="dashboard-hero">
+            <div class="dashboard-hero-copy">
+                <p class="eyebrow">YOUR VEHICLE OVERVIEW</p>
+                <h2>Every detail. One clear view.</h2>
+                <p>Track vehicle records, ownership and important milestones with confidence.</p>
+                <a class="btn btn-primary" href="search.html">Explore vehicle records</a>
+            </div>
+            <img
+                src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                alt="Modern vehicle ready for the road"
+                loading="lazy">
+            <span class="dashboard-hero-shade" aria-hidden="true"></span>
+        </section>
+
+        <section class="form-grid">
+            <article class="panel">
+                <h2>Total Vehicles</h2>
+                <p id="totalVehicles">—</p>
+            </article>
+            <article class="panel">
+                <h2>Total Owners</h2>
+                <p id="totalOwners">—</p>
+            </article>
+            <article class="panel">
+                <h2>Service Records</h2>
+                <p id="totalServices">—</p>
+            </article>
+            <article class="panel">
+                <h2>Accident Records</h2>
+                <p id="totalAccidents">—</p>
+            </article>
+        </section>
+
+        <section class="panel">
+            <h2>Vehicle Management</h2>
+            <p><a class="btn btn-primary" href="search.html">Search vehicles</a></p>
+            <button id="logoutButton" class="btn btn-secondary" type="button">Sign out</button>
+        </section>
+    </main>
+</body>
+</html>

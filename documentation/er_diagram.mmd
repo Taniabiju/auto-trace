@@ -1,0 +1,76 @@
+erDiagram
+    OWNER ||--o{ OWNERSHIP_HISTORY : "is recorded in"
+    VEHICLE ||--o{ OWNERSHIP_HISTORY : "has owners over time"
+    VEHICLE ||--o{ SERVICE_HISTORY : "has service records"
+    VEHICLE ||--o{ ACCIDENT_HISTORY : "has accident records"
+    VEHICLE ||--o{ VEHICLE_DOCUMENT : "has documents"
+
+    OWNER {
+        int Owner_ID PK
+        varchar Owner_Name
+        varchar Contact_Number UK
+        varchar Email UK
+        varchar Address "nullable"
+        varchar ID_Proof_Type
+        varchar ID_Proof_Number UK
+    }
+
+    VEHICLE {
+        int Vehicle_ID PK
+        varchar Registration_Number UK
+        varchar Chassis_Number UK
+        varchar Engine_Number UK
+        varchar Brand
+        varchar Model
+        year Manufacture_Year
+        int Current_Mileage
+        varchar Fuel_Type
+        varchar Color "nullable"
+    }
+
+    OWNERSHIP_HISTORY {
+        int Ownership_ID PK
+        int Vehicle_ID FK
+        int Owner_ID FK
+        date Start_Date
+        date End_Date "nullable for current owner"
+        varchar Transfer_Type
+    }
+
+    SERVICE_HISTORY {
+        int Service_ID PK
+        int Vehicle_ID FK
+        date Service_Date
+        varchar Service_Type
+        varchar Workshop_Name
+        int Mileage_At_Service
+        decimal Cost
+    }
+
+    ACCIDENT_HISTORY {
+        int Accident_ID PK
+        int Vehicle_ID FK
+        date Accident_Date
+        varchar Location
+        varchar Severity
+        varchar Description "nullable"
+        decimal Repair_Cost "nullable"
+    }
+
+    VEHICLE_DOCUMENT {
+        int Document_ID PK
+        int Vehicle_ID FK
+        varchar Document_Type
+        varchar Document_Number UK
+        date Issue_Date
+        date Expiry_Date
+    }
+
+    APP_USERS {
+        int user_id PK
+        varchar name
+        varchar username UK
+        varchar email UK
+        varchar password_hash
+        timestamp created_at
+    }

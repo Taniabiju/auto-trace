@@ -1,0 +1,16 @@
+
+{
+  "name": "used-vehicle-history-system",
+  "version": "1.0.0",
+  "description": "Used Vehicle History Database Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
